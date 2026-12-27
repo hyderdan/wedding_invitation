@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ijas Ahammed &amp; Sunaina | 2 January 2027</title>
+  <meta name="description" content="You are invited to the wedding of Ijas Ahammed and Sunaina PA.">
+  <meta name="theme-color" content="#2c1118">
+  <meta name="robots" content="noindex">
+
+  <!-- WhatsApp preview: after deploying, replace YOUR-SITE with your Vercel name -->
+  <meta property="og:title" content="Ijas Ahammed &amp; Sunaina | Wedding Invitation">
+  <meta property="og:description" content="Saturday, 2 January 2027. Tap to open your invitation.">
+  <meta property="og:image" content="https://YOUR-SITE.vercel.app/assets/card.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+  <!-- Envelope opening screen -->
+  <button id="cover" aria-label="Open the invitation">
+    <span class="envelope">
+      <span class="flap"></span>
+      <span class="cover-names">Ijas <i>&amp;</i> Sunaina</span>
+      <span class="seal">
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <g fill="none" stroke="#f3d9c4" stroke-width="2.2" stroke-linecap="round">
+            <path d="M50 44c5-2 10 2 8 8s-11 8-15 2-1-16 8-18 19 5 17 16-13 19-24 14-14-19-6-28"/>
+            <path d="M38 68c4 6 16 8 24 1M50 74v8M50 79c-7 1-11-2-13-6 6-1 11 1 13 6zm0 0c7 1 11-2 13-6-6-1-11 1-13 6z"/>
+          </g>
+        </svg>
+      </span>
+    </span>
+    <span class="tap">Tap to Open</span>
+  </button>
+
+  <canvas id="petals" aria-hidden="true"></canvas>
+
+  <main>
+    <section class="hero">
+      <img class="deco top-left" src="assets/flowers-top.png" alt="">
+      <img class="deco top-right" src="assets/flowers-top.png" alt="">
+      <p class="arabic" lang="ar" dir="rtl">السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ</p>
+      <div class="divider">❖</div>
+      <p class="arabic" lang="ar" dir="rtl">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
+      <h1>
+        <span>Ijas Ahammed</span>
+        <small>with</small>
+        <span>Sunaina PA</span>
+      </h1>
+      <p class="date">Saturday · 2 January 2027</p>
+      <p class="scroll">Scroll ↓</p>
+    </section>
+
+    <section class="reveal">
+      <h3>Mr. Abdul Kabeer &amp; Febeena Kabeer</h3>
+      <p class="small">Pallathukadavil House, Thuravumkara P.O, Kanjoor</p>
+      <p class="invite">Cordially invite your gracious presence and blessings with family on the occasion of the wedding reception of our son</p>
+
+      <div class="person">
+        <h2>Ijas Ahammed</h2>
+        <p>G/s of late P.K. Ibrahimkutty &amp; late Sainaba Ibrahimkutty</p>
+        <p>G/s of late K.P. Muhammed Ali &amp; Nafeesa Muhammed Ali</p>
+      </div>
+      <div class="divider">With</div>
+      <div class="person">
+        <h2>Sunaina PA</h2>
+        <p>D/o Mr. Abdul Jabbar P.M &amp; Mumthaz T.S</p>
+        <p>Pariyarath House, Thuruth, Aluva</p>
+      </div>
+      <p class="inshallah">“In sha Allah”</p>
+    </section>
+
+    <section class="reveal">
+      <h4>Counting down to our day</h4>
+      <div id="countdown">
+        <div><b data-unit="d">0</b><span>Days</span></div>
+        <div><b data-unit="h">0</b><span>Hours</span></div>
+        <div><b data-unit="m">0</b><span>Minutes</span></div>
+        <div><b data-unit="s">0</b><span>Seconds</span></div>
+      </div>
+      <p id="countdown-msg" hidden></p>
+    </section>
+
+    <section>
+      <h4 class="reveal">Celebrations</h4>
+
+      <article class="event reveal">
+        <h2>Nikkah</h2>
+        <p><strong>Saturday, 2 January 2027</strong><br>24 Rajab 1448<br>11:30 AM</p>
+        <p>Thottumugham East Jama'ath,<br>Riva Convention Center<br><em>(N.K Auditorium)</em></p>
+        <div class="actions">
+          <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Riva+Convention+Center+Thottumugham+Aluva">View Map</a>
+          <a class="btn ghost" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Nikkah%3A+Ijas+%26+Sunaina&dates=20270102T060000Z/20270102T080000Z&location=Riva+Convention+Center%2C+Thottumugham">Add to Calendar</a>
+        </div>
+      </article>
+
+      <article class="event reveal">
+        <h2>Reception</h2>
+        <p><strong>Saturday, 2 January 2027</strong><br>6:30 PM – 9:30 PM</p>
+        <p>Reem Convention Centre,<br>Mudikkal</p>
+        <div class="actions">
+          <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Reem+Convention+Centre+Mudikkal">View Map</a>
+          <a class="btn ghost" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wedding+Reception%3A+Ijas+%26+Sunaina&dates=20270102T130000Z/20270102T160000Z&location=Reem+Convention+Centre%2C+Mudikkal">Add to Calendar</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="closing reveal">
+      <img class="deco bottom-left" src="assets/flowers-bl.png" alt="">
+      <img class="deco bottom-right" src="assets/flowers-br.png" alt="">
+      <p class="invite">Your presence and duas will make our day complete.</p>
+      <div class="divider">♥</div>
+      <p><em>Sharing the happiness</em><br>Arfaz Kabeer</p>
+      <p><a href="tel:+919497299816">9497299816</a> · <a href="tel:+919446555421">9446555421</a></p>
+      <div class="actions">
+        <a class="btn ghost" href="assets/card.jpg" download="Ijas-Sunaina-Invitation.jpg">Save Card</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Background music: replace assets/music.mp3 to change the song -->
+  <audio id="music" src="assets/music.mp3" loop preload="auto"></audio>
+  <button id="music-btn" aria-label="Play or pause music" hidden>♫</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

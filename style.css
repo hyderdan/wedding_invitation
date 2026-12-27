@@ -1,0 +1,155 @@
+:root {
+  --wine: #2c1118;
+  --rose: #a8305a;
+  --gold: #b08d57;
+  --ivory: #fbf6ef;
+  --ink: #5a2a38;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--wine);
+  color: var(--ink);
+  font: 500 1.1rem/1.6 "Cormorant Garamond", Georgia, serif;
+  text-align: center;
+}
+body.locked { overflow: hidden; }
+[hidden] { display: none !important; }
+
+main {
+  max-width: 480px;
+  margin: 0 auto;
+  background: var(--ivory);
+  overflow: hidden;
+}
+section { position: relative; padding: 56px 24px; }
+
+/* ---------- Envelope ---------- */
+#cover {
+  position: fixed; inset: 0; z-index: 20;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 34px;
+  width: 100%; border: 0; cursor: pointer;
+  background: radial-gradient(circle at 50% 40%, #4a1e2a, var(--wine) 70%);
+  font-family: inherit;
+  transition: opacity .8s ease .9s, visibility 0s 1.7s;
+}
+.envelope {
+  position: relative; display: block;
+  width: min(86vw, 360px); aspect-ratio: 3 / 4;
+  background: linear-gradient(160deg, #fffaf2, #efe3d1);
+  border-radius: 8px;
+  box-shadow: 0 25px 60px #0008;
+  perspective: 900px;
+}
+.envelope::before {
+  content: ""; position: absolute; inset: 12px;
+  border: 1px solid #b08d5788; border-radius: 4px;
+}
+.flap {
+  position: absolute; top: 0; left: 0; width: 100%; height: 52%;
+  background: linear-gradient(#f4e9d8, #e6d5bc);
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  transform-origin: top;
+  transition: transform 1s ease .2s;
+}
+.seal {
+  position: absolute; top: 52%; left: 50%; z-index: 2;
+  width: 96px; height: 96px; margin: -48px 0 0 -48px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #9b2d45, #5c1324 75%);
+  box-shadow: 0 6px 14px #0006, inset 0 0 0 6px #ffffff14;
+  transition: transform .5s ease, opacity .5s ease;
+}
+.seal svg { width: 100%; height: 100%; }
+.cover-names {
+  position: absolute; bottom: 13%; left: 0; width: 100%;
+  font: 2.2rem "Great Vibes", cursive; color: #7a1f36;
+}
+.cover-names i { font-size: 1.6rem; color: var(--gold); }
+.tap {
+  color: #f3d9c4; letter-spacing: .3em; text-transform: uppercase; font-size: .95rem;
+  animation: pulse 1.8s ease-in-out infinite;
+}
+#cover.open { opacity: 0; visibility: hidden; }
+#cover.open .flap { transform: rotateX(180deg); }
+#cover.open .seal { transform: scale(1.6); opacity: 0; }
+@keyframes pulse { 50% { opacity: .35; } }
+
+/* ---------- Content ---------- */
+.hero {
+  min-height: 100vh; min-height: 100svh;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding-top: 160px;
+}
+.deco { position: absolute; pointer-events: none; }
+.top-left  { top: 0; left: 0; width: 36%; }
+.top-right { top: 0; right: 0; width: 26%; transform: scaleX(-1); }
+.bottom-left  { bottom: 0; left: 0; width: 32%; }
+.bottom-right { bottom: 0; right: 0; width: 28%; }
+
+.arabic { position: relative; font: 1.55rem/2 "Amiri", serif; color: var(--rose); }
+.divider {
+  display: flex; align-items: center; justify-content: center; gap: 12px;
+  margin: 14px auto; max-width: 260px; color: var(--gold); font-style: italic;
+}
+.divider::before, .divider::after { content: ""; flex: 1; height: 1px; background: var(--gold); opacity: .6; }
+
+h1, h2 { font-family: "Great Vibes", cursive; font-weight: 400; color: var(--rose); line-height: 1.25; }
+h1 { margin: 28px 0 18px; font-size: clamp(3rem, 14vw, 4rem); }
+h1 span { display: block; }
+h1 small { display: block; font: italic 1.2rem "Cormorant Garamond", serif; color: var(--gold); }
+h2 { font-size: 2.8rem; margin-bottom: 8px; }
+h3 { font-size: 1.4rem; color: var(--rose); }
+h4 { font-size: 1rem; font-weight: 600; letter-spacing: .25em; text-transform: uppercase; color: var(--gold); margin-bottom: 24px; }
+
+.date { letter-spacing: .12em; text-transform: uppercase; }
+.scroll { margin-top: 36px; font-size: .9rem; color: var(--gold); animation: pulse 1.8s infinite; }
+.small { font-size: 1rem; }
+.invite { font-style: italic; font-size: 1.25rem; color: var(--rose); margin: 20px 0 28px; }
+.person p { font-size: 1rem; }
+.inshallah { margin-top: 24px; font-size: 1.6rem; font-style: italic; color: var(--rose); }
+
+#countdown { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+#countdown div { padding: 14px 0; border: 1px solid #b08d5766; border-radius: 40px; background: #fff8; }
+#countdown b { display: block; font-size: 1.9rem; color: var(--rose); font-variant-numeric: tabular-nums; }
+#countdown span { font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; }
+#countdown-msg { font-size: 1.5rem; color: var(--rose); }
+
+.event {
+  margin-bottom: 26px; padding: 30px 18px;
+  border: 1px solid var(--gold); border-radius: 180px 180px 14px 14px;
+  background: #fffdf9; box-shadow: 0 10px 30px #5c13240f;
+}
+.event h2 { margin-top: 22px; }
+.event p { margin-bottom: 14px; }
+
+.actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 18px; }
+.btn {
+  display: inline-block; padding: 10px 22px;
+  border: 1px solid var(--rose); border-radius: 30px;
+  background: var(--rose); color: #fff;
+  font: 600 1rem "Cormorant Garamond", serif; text-decoration: none; cursor: pointer;
+}
+.btn.ghost { background: transparent; color: var(--rose); }
+.closing { padding-bottom: 180px; }
+.closing a:not(.btn) { color: var(--rose); }
+
+.reveal { opacity: 0; transform: translateY(36px); transition: opacity .9s ease, transform .9s ease; }
+.reveal.show { opacity: 1; transform: none; }
+
+#music-btn {
+  position: fixed; right: 16px; bottom: 16px; z-index: 10;
+  width: 46px; height: 46px; border-radius: 50%;
+  border: 1px solid var(--gold); background: var(--wine); color: #f3d9c4;
+  font-size: 1.3rem; cursor: pointer;
+}
+#music-btn.paused { opacity: .55; }
+
+#petals { position: fixed; top: 0; left: 0; z-index: 25; width: 100%; height: 100%; pointer-events: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .reveal { opacity: 1; transform: none; }
+  #petals { display: none; }
+}
